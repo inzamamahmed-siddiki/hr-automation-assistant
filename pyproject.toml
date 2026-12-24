@@ -1,0 +1,9 @@
+[project]
+name = "agentic-ai-hr-assist-project"
+version = "0.1.0"
+description = "HR automation assistant built as an MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.27.1,<2",
+]
